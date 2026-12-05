@@ -18,5 +18,14 @@ class TrafficLight:
 
     #Transition table for the dfa
     self.transitions = {}
+    "Red": {
+        "timer": "Green",
+        "sensor": "Green",
+        "emergency_trigger": "Emergency_Active",
+        "emergency_clear": "Red"
+    },
+    
+
+
 
 
