@@ -32,6 +32,13 @@ class TrafficLight:
         "emergency_clear": "Green"
         },
     },
+
+    "Yellow": {
+        "timer": "Red",
+        "sensor": "Yellow",
+        "emergency_trigger": "Emergency_Active",
+        "emergency_clear": "Yellow"
+    }
     
 
 
